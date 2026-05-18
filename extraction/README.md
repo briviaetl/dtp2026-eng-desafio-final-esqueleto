@@ -1,0 +1,1 @@
+### Inserir neste diretório os scripts de extração de dados, usando Python
